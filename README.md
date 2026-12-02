@@ -14,7 +14,7 @@ Filtra candidatos por experiencia y puntaje, para elegir los más aptos de forma
 - README.md: Descripción del proyecto
 
 ## Tablero Trello
-Enlace del tablero de Trello del proyecto.
+https://trello.com/b/ujpvZESQ/preseleccion-de-talento-humano-elieth-fuentes
 
 ## Integrante
 Elieth Fuentes - SENA
